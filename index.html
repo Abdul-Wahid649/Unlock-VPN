@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unlock VPN</title>
+    <link rel="shortcut icon" href="favicon.icon" type="image/x-icon" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header
+      class="py-5 header d-flex align-items-center justify-content-center"
+    >
+      <div class="p-0">
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg bg-transparent py-3 mb-3">
+          <div class="container p-0">
+            <div class="d-flex flex-row justify-content-between">
+              <!-- Logo -->
+               <div class="logo col-6 col-md-12">
+              <a class="navbar-brand" href="/">
+                <img
+                  src="Images/logo.png"
+                  alt="unlock VPN"
+                  class="img-fluid logo-image"
+                />
+              </a>
+              </div>
+
+              <div class="d-flex gap-1 align-items-center d-lg-none">
+                <button
+                  class="navbar-toggler border-0 shadow-none"
+                  type="button"
+                  data-bs-toggle="offcanvas"
+                  data-bs-target="#mobileNavbar"
+                  aria-controls="mobileNavbar"
+                  aria-label="Open navigation"
+                >
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Desktop Navbar -->
+            <div
+              class="collapse navbar-collapse d-none d-flex justify-content-end mb-4"
+            >
+              <ul class="navbar-nav mb-0">
+                <li class="nav-item">
+                  <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#menu">FEATURES</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="about.html">COVERAGE</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="about.html">PACKAGES</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="contact.html">CONTACT</a>
+                </li>
+                <div class="btn justify-content-start align-items-start d-flex">
+                  <button class="btn-pro-vpn styled-btn">
+                    Get Pro VPN <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+                <!-- Login -->
+                <div class="button">
+                  <a
+                    href="#menu"
+                    class="btn bg-red text-white rounded-3 px-4 d-flex align-items-center justify-content-center"
+                  >
+                    <i class="fa-regular fa-user"></i>
+                    Login
+                  </a>
+                </div>
+              </ul>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Mobile Offcanvas Menu -->
+        <div
+          class="offcanvas offcanvas-start bg-white d-lg-none"
+          tabindex="-1"
+          id="mobileNavbar"
+          aria-labelledby="mobileNavbarLabel"
+        >
+          <!-- Header -->
+          <div class="offcanvas-header border-bottom">
+            <button
+              type="button"
+              class="btn-close shadow-none"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+
+          <!-- Body -->
+          <div class="offcanvas-body d-flex flex-column">
+            <!-- Navigation Links -->
+            <ul class="navbar-nav gap-2 mb-4">
+              <li class="nav-item">
+                <a
+                  class="nav-link py-2"
+                  href="index.html"
+                  data-bs-dismiss="offcanvas"
+                >
+                  Home
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a
+                  class="nav-link py-2"
+                  href="#menu"
+                  data-bs-dismiss="offcanvas"
+                >
+                  FEATURES
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a
+                  class="nav-link py-2"
+                  href="about.html"
+                  data-bs-dismiss="offcanvas"
+                >
+                  COVERAGE
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a
+                  class="nav-link py-2"
+                  href="about.html"
+                  data-bs-dismiss="offcanvas"
+                >
+                  PACKAGES
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a
+                  class="nav-link py-2"
+                  href="contact.html"
+                  data-bs-dismiss="offcanvas"
+                >
+                  CONTACT
+                </a>
+              </li>
+            </ul>
+
+            <!-- Get Pro VPN Button -->
+            <div class="d-grid mb-3">
+              <button type="button" class="btn-pro-vpn w-100 py-2 styled-btn">
+                Get Pro VPN
+                <i class="fa-solid fa-arrow-right ms-2"></i>
+              </button>
+            </div>
+
+            <!-- Login Button -->
+            <a
+              href="#menu"
+              class="btn bg-red text-white rounded-3 py-2 w-100 d-flex align-items-center justify-content-center gap-2"
+              data-bs-dismiss="offcanvas"
+            >
+              <i class="fa-regular fa-user"></i>
+              Login
+            </a>
+          </div>
+        </div>
+
+        <div class="row align-items-center gy-4 mx-0">
+          <div
+            class="hero-content col-12 col-lg-6 d-flex flex-column gap-3 px-3 px-lg-5"
+          >
+            <div class="title">
+              <h1 class="poppins-700">
+                your <span class="yellow">simple</span> <br />
+                solution online privacy.
+              </h1>
+            </div>
+            <div class="para ps-3 align-items-center">
+              <p class="open-sans-400">
+                Private connections. Fast speeds. Online freedom High-speed
+                Unlock_VPN that safeguards your Privet privacy.
+              </p>
+            </div>
+            <div class="btn justify-content-start align-items-start d-flex">
+              <button class="styled-btn">
+                Get Start Now <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+          <div class="hero-img col-12 col-lg-6">
+            <div>
+              <img src="Images/hero-img.png" alt="hero-img" class="img-fluid" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container-fluid main py-5">
+        <div class="container py-5">
+            <div class="row">
+                <div class="image col-12 col-lg-6">
+                    <img src="Images/main-bg1.png" alt="main-bg1" class="img-fluid">
+                </div>
+                <div class="content col-12 col-lg-6">
+                    <h5 class="blue open-sans-400 m-0">Customer Services</h5>
+                    <h1 class="poppins-600 fs-1">Get fasts secure access <br> best internet</h1>
+                    <p class="open-sans-400 mt-3 mb-5">Your real IP address disappear so that your online activity can’t be tracke Our strict zero log policy keeps your identity under wrap. order preserve your privacy, we’ll never record your activity.</p>
+                    <div>
+                        <div class="icon-box d-flex my-3 gap-2">
+                            <div class="icon">
+                                <img src="Images/main-icon1.png" alt="main-icon1" class="img-fluid">
+                            </div>
+                            <div class="icon-data">
+                                <h5 class="poppins-500">Secure Access</h5>
+                                <p class="open-sans-400">Secured access all the content you love make sure locations private and your sensitive data.</p>
+                            </div>
+                            
+                        </div>
+                        <div class="icon-box d-flex mb-3 gap-2">
+                            <div class="icon">
+                                <img src="Images/main-icon1.png" alt="main-icon1" class="img-fluid">
+                            </div>
+                            <div class="icon-data">
+                                <h5 class="poppins-500">Secure Access</h5>
+                                <p class="open-sans-400">Secured access all the content you love make sure locations private and your sensitive data.</p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+
+                </div>
+            </div>
+            <div class="row py-5">
+                <img src="Images/dotts-row.png" alt="dotts-row">
+            </div>
+            <div class="row">
+                
+                <div class="content col-12 col-lg-6">
+                    <h5 class="blue open-sans-400 m-0">Customer Services</h5>
+                    <h1 class="poppins-600 fs-1">Get fasts secure access <br> best internet</h1>
+                    <p class="open-sans-400 mt-3 mb-5">Your real IP address disappear so that your online activity can’t be tracke Our strict zero log policy keeps your identity under wrap. order preserve your privacy, we’ll never record your activity.</p>
+                    <div>
+                        <div class="icon-box d-flex my-3 gap-2">
+                            <div class="icon">
+                                <img src="Images/main-icon1.png" alt="main-icon1" class="img-fluid">
+                            </div>
+                            <div class="icon-data">
+                                <h5 class="poppins-500">Secure Access</h5>
+                                <p class="open-sans-400">Secured access all the content you love make sure locations private and your sensitive data.</p>
+                            </div>
+                            
+                        </div>
+                        <div class="icon-box d-flex mb-3 gap-2">
+                            <div class="icon">
+                                <img src="Images/main-icon1.png" alt="main-icon1" class="img-fluid">
+                            </div>
+                            <div class="icon-data">
+                                <h5 class="poppins-500">Secure Access</h5>
+                                <p class="open-sans-400">Secured access all the content you love make sure locations private and your sensitive data.</p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+
+                </div>
+                <div class="image col-12 col-lg-6">
+                    <img src="Images/main-bg2.png" alt="main-bg1" class="img-fluid">
+                </div>
+            </div>
+            <div class="row py-5">
+                <img src="Images/dotts-row.png" alt="dotts-row">
+            </div>
+            <div class="row">
+                <div class="image col-12 col-lg-6">
+                    <img src="Images/main-bg3.png" alt="main-bg1" class="img-fluid">
+                </div>
+                <div class="content col-12 col-lg-6">
+                    <h5 class="blue open-sans-400 m-0">Customer Services</h5>
+                    <h1 class="poppins-600 fs-1">Get fasts secure access <br> best internet</h1>
+                    <p class="open-sans-400 mt-3 mb-5">Your real IP address disappear so that your online activity can’t be tracke Our strict zero log policy keeps your identity under wrap. order preserve your privacy, we’ll never record your activity.</p>
+                    <div>
+                        <div class="icon-box d-flex my-3 gap-2">
+                            <div class="icon">
+                                <img src="Images/main-icon1.png" alt="main-icon1" class="img-fluid">
+                            </div>
+                            <div class="icon-data">
+                                <h5 class="poppins-500">Secure Access</h5>
+                                <p class="open-sans-400">Secured access all the content you love make sure locations private and your sensitive data.</p>
+                            </div>
+                            
+                        </div>
+                        <div class="icon-box d-flex mb-3 gap-2">
+                            <div class="icon">
+                                <img src="Images/main-icon1.png" alt="main-icon1" class="img-fluid">
+                            </div>
+                            <div class="icon-data">
+                                <h5 class="poppins-500">Secure Access</h5>
+                                <p class="open-sans-400">Secured access all the content you love make sure locations private and your sensitive data.</p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+
+                </div>
+            </div>
+            <section class="container-fluid my-5">
+                <img src="Images/main.video.png" alt="main-video">
+            </section>
+        </div>
+
+    </main>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
