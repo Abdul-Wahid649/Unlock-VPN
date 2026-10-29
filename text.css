@@ -1,0 +1,130 @@
+:root { --blue:#0a84ff; --ink:#111; --muted:#666; }
+  body { font-family:'Open Sans',sans-serif; color:var(--ink); background:#fff; }
+ 
+  .testi { padding:80px 0; overflow:hidden; }
+  .testi .label { color:var(--blue); font-family:'Poppins',sans-serif; font-weight:500; font-size:1.15rem; margin-bottom:4px; }
+  .testi h2 { font-family:'Poppins',sans-serif; font-weight:600; font-size:clamp(1.9rem,4vw,2.5rem); margin-bottom:20px; }
+  .testi .desc { color:var(--muted); max-width:360px; line-height:1.75; }
+ 
+  /* ---------- Blob stage (shape = SVG) ---------- */
+  .stage { position:relative; max-width:560px; margin:0 auto; aspect-ratio:520/470; }
+  .stage > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+ 
+  .content {
+    position:absolute; left:15%; right:11%; top:27%; bottom:12%;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; color:#fff; z-index:1;
+  }
+  .quote-text { font-size:.95rem; line-height:1.8; margin-bottom:16px; }
+  .person { display:flex; align-items:center; gap:12px; text-align:left; }
+  .person img { width:60px; height:60px; border-radius:50%; object-fit:cover; }
+  .person .name { font-size:1.15rem; line-height:1.2; }
+  .person .role { font-size:.85rem; opacity:.9; }
+ 
+  .arrows { margin-top:26px; display:flex; gap:14px; }
+  .arrows button { background:none; border:0; color:#fff; padding:6px; line-height:0; cursor:pointer; border-radius:50%; transition:background .2s; }
+  .arrows button:hover { background:rgba(255,255,255,.18); }
+  .arrows button:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+ 
+  .swap { transition:opacity .25s ease; }
+  .swap.out { opacity:0; }
+ 
+  /* ---------- Floating avatars (desktop only) ---------- */
+  .float-av {
+    position:absolute; padding:0; cursor:pointer; z-index:2;
+    width:56px; height:56px; border-radius:50%;
+    border:3px solid transparent; background:none;
+    transition:width .3s,height .3s,border-color .3s,box-shadow .3s;
+  }
+  .float-av img { width:100%; height:100%; border-radius:50%; object-fit:cover; display:block; }
+  .float-av:focus-visible { outline:2px solid var(--blue); outline-offset:3px; }
+  .float-av.active { width:92px; height:92px; border-color:#fff; box-shadow:0 0 0 3px var(--blue),0 10px 24px rgba(10,132,255,.35); }
+ 
+  .av-1 { top:9%;  left:-1%; }
+  .av-2 { bottom:4%; left:-7%; }
+  .av-3 { bottom:22%; right:-3%; }
+  .av-4 { top:-2%; right:12%; }
+ 
+  /* ---------- Mobile: avatars hide, shape same rehta hai ---------- */
+  @media (max-width:767.98px) {
+    .float-av { display:none; }
+    .testi { padding:56px 0; }
+    .stage { aspect-ratio:auto; min-height:440px; }
+    .stage > svg { preserveAspectRatio:none; }
+    .content { left:12%; right:9%; top:24%; bottom:12%; }
+  }
+
+
+  /* Plan section  */
+.card-radius{
+    border-bottom-right-radius: 24px !important;
+}
+
+.plans-bg{
+    background: url(Images/plans-bg.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: start;
+}
+
+.network{
+     background: url(Images/private-bg.png);
+    background-size:100% 100%;
+    background-repeat: no-repeat;
+    background-position: start center;
+    
+}
+
+
+.faq-item {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.faq-item p {
+    color: black;
+  line-height: 1.7;
+}
+
+.faq-item.active {
+  background-color: #e2f1fe;
+  color: #fff;
+}
+
+.faq-item.active h5,
+.faq-item.active i {
+  color: #0089FF !important;
+}
+
+.read-more-btn {
+  background-color: #f8c779;
+  color: #fff;
+  font-weight: 700;
+}
+
+.read-more-btn:hover {
+  background-color: #efb65c;
+  color: #fff;
+}
+
+/* Ready to get  */
+.ready-to-get{
+    background: url(Images/read-to-get-bg.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+@media (max-width: 768px) {
+    .ready-to-get{
+        height: 50vh;
+    }   
+    .ready-to-get h1{
+        font-size: 18px !important;
+    } 
+}
+
+
+
+
