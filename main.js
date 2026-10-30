@@ -52,40 +52,37 @@ function showFaq(index) {
 
 
 
-const data = [
-    { name:'Bobby Lee', role:'TechRadar@CEO', img:'https://i.pravatar.cc/200?img=47',
-      text:"Unlock VPN deliver some of the best download speeds we've seen even from the most distant locations" },
-    { name:'Sara Khan', role:'CyberDaily@Editor', img:'https://i.pravatar.cc/200?img=44',
-      text:"Setup took two minutes and streaming never buffered once. It simply works wherever I travel" },
-    { name:'Emma Clark', role:'SecureNet@CTO', img:'https://i.pravatar.cc/200?img=32',
-      text:"No logs, strong encryption and a clean app. This is the VPN we now recommend to our whole team" },
-    { name:'Ayesha Noor', role:'Freelance@Designer', img:'https://i.pravatar.cc/200?img=45',
-      text:"Fast, private and affordable. Public Wi-Fi no longer worries me when I work from cafes" }
-  ];
+const tmData = [
+  { name:'Bobby Lee',  role:'TechRadar@CEO', img:'images/tm-image1.png', quote:"Unlock VPN deliver some the best download speeds we've seen even from the most distant locations" },
+  { name:'Bobby Lee',    role:'Founder, Nexa',  img:'images/tm-image2.png', quote:"Pro VPN proprietary Hydra protocol deliver some the best download speeds we've seen even from the most distant locations" },
+  { name:'Maria Lopez', role:'Product Manager',img:'https://i.pravatar.cc/200?img=32', quote:'Clear communication at every step. I would happily recommend them to any growing business.' },
+];
  
-  let current = 0, timer;
-  const $ = id => document.getElementById(id);
-  const swaps = document.querySelectorAll('.swap');
-  const floats = document.querySelectorAll('.float-av');
-  floats.forEach((b,i) => b.querySelector('img').src = data[i].img);
+const tmQuote  = document.getElementById('tmQuote');
+const tmAuthor = document.getElementById('tmAuthor');
+const tmPhoto  = document.getElementById('tmPhoto');
+const tmName   = document.getElementById('tmName');
+const tmRole   = document.getElementById('tmRole');
+const tmDots   = document.querySelectorAll('.tm__dot');
+let tmIndex = 0;
  
-  function render() {
-    const d = data[current];
-    $('quote').textContent = d.text;
-    $('pImg').src = d.img; $('pImg').alt = d.name;
-    $('pName').textContent = d.name;
-    $('pRole').textContent = d.role;
-    floats.forEach((b,i) => b.classList.toggle('active', i === current));
-  }
-  function go(i) {
-    current = (i + data.length) % data.length;
-    swaps.forEach(s => s.classList.add('out'));
-    setTimeout(() => { render(); swaps.forEach(s => s.classList.remove('out')); }, 250);
-    restart();
-  }
-  function restart() { clearInterval(timer); timer = setInterval(() => go(current + 1), 5000); }
+tmDots.forEach((d, i) => { d.querySelector('img').src = tmData[i].img; });
  
-  $('prev').onclick = () => go(current - 1);
-  $('next').onclick = () => go(current + 1);
-  floats.forEach(b => b.onclick = () => go(+b.dataset.i));
-  render(); restart();
+function tmShow(i) {
+  tmIndex = (i + tmData.length) % tmData.length;
+  [tmQuote, tmAuthor].forEach(el => el.classList.add('is-hidden'));
+  setTimeout(() => {
+    const t = tmData[tmIndex];
+    tmQuote.textContent = t.quote;
+    tmPhoto.src = t.img; tmPhoto.alt = t.name;
+    tmName.textContent = t.name;
+    tmRole.textContent = t.role;
+    [tmQuote, tmAuthor].forEach(el => el.classList.remove('is-hidden'));
+  }, 250);
+  tmDots.forEach((d, k) => d.classList.toggle('is-active', k === tmIndex));
+}
+ 
+document.getElementById('tmPrev').addEventListener('click', () => tmShow(tmIndex - 1));
+document.getElementById('tmNext').addEventListener('click', () => tmShow(tmIndex + 1));
+tmDots.forEach(d => d.addEventListener('click', () => tmShow(+d.dataset.i)));
+tmShow(0);
