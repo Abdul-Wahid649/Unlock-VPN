@@ -15,14 +15,14 @@
 </head>
 
 <body>
-  <header class="py-5 header d-flex align-items-center justify-content-center">
+  <header class="header d-flex align-items-center justify-content-center pb-5 mb-5">
     <div class="p-0">
       <!-- Navbar -->
-      <nav class="navbar navbar-expand-lg bg-transparent py-3 mb-3">
-        <div class="container p-0">
+      <nav class="navbar navbar-expand-lg bg-transparent my-3">
+        <div class="container p-0 d-flex align-items-center">
           <div class="d-flex flex-row justify-content-between">
             <!-- Logo -->
-            <div class="logo col-6 col-md-12">
+            <div class="logo">
               <a class="navbar-brand" href="/">
                 <img src="Images/logo.png" alt="unlock VPN" class="img-fluid logo-image" />
               </a>
@@ -37,7 +37,7 @@
           </div>
 
           <!-- Desktop Navbar -->
-          <div class="collapse navbar-collapse d-none d-flex justify-content-end mb-4">
+          <div class="collapse navbar-collapse d-none d-flex justify-content-evenly">
             <ul class="navbar-nav mb-0">
               <li class="nav-item">
                 <a class="nav-link active" href="index.html">Home</a>
@@ -57,20 +57,24 @@
               <li class="nav-item">
                 <a class="nav-link" href="contact.html">CONTACT</a>
               </li>
-              <div class="btn justify-content-start align-items-start d-flex">
-                <button class="btn-pro-vpn styled-btn">
-                  Get Pro VPN <i class="fa-solid fa-arrow-right"></i>
-                </button>
-              </div>
-              <!-- Login -->
-              <div class="button">
-                <a href="#menu"
-                  class="btn bg-red text-white rounded-3 px-4 d-flex align-items-center justify-content-center">
-                  <i class="fa-regular fa-user"></i>
-                  Login
-                </a>
-              </div>
+              
             </ul>
+            <!-- buttons  -->
+             <div class="buttons d-flex flex-row">
+              <div class="btn justify-content-start align-items-start d-flex p-0">
+                  <button class="btn-pro-vpn styled-btn">
+                    Get Pro VPN <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+                <!-- Login -->
+                <div class="button">
+                  <a href="#menu"
+                    class="btn text-white d-flex align-items-center justify-content-center">
+                    <i class="fa-regular fa-user"></i>
+                    Login
+                  </a>
+                </div>
+             </div>
           </div>
         </div>
       </nav>
@@ -136,8 +140,8 @@
         </div>
       </div>
 
-      <div class="row align-items-center gy-4 mx-0">
-        <div class="hero-content col-12 col-lg-6 d-flex flex-column gap-3 px-3 px-lg-5">
+      <div class="row align-items-center mt-5">
+        <div class="hero-content col-12 col-lg-6 d-flex flex-column gap-3">
           <div class="title">
             <h1 class="poppins-700">
               your <span class="yellow">simple</span> <br />
@@ -146,8 +150,7 @@
           </div>
           <div class="para ps-3 align-items-center">
             <p class="open-sans-400">
-              Private connections. Fast speeds. Online freedom High-speed
-              Unlock_VPN that safeguards your Privet privacy.
+              Connections are private. quick speeds. Internet liberty. UnlockVPN delivers high-speed protection to defend your private privacy.
             </p>
           </div>
           <div class="btn justify-content-start align-items-start d-flex">
