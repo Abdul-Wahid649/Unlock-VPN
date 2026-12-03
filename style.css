@@ -345,7 +345,7 @@ p#tmQuote {
 
 
 footer{
-    background: black;
+    background: url(./Images/footer-img.webp);
 }
 
 .drop-down-btn, .email{
@@ -363,4 +363,18 @@ footer{
 
 input{
     border-right: 1px solid blue;
+}
+
+.chat p a{
+    font-style: none;
+    text-decoration: none;
+    color: white;
+}
+.footer-email:focus {
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+.email img{
+    background: #429dee;
 }
